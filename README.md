@@ -1,18 +1,20 @@
-# BoseHub
+# BosetHub
 
 **Bring back the preset buttons on your SoundTouch speakers.**
 
 The SoundTouch cloud service shut down on 6 May 2026. Since then, the preset
-buttons on SoundTouch speakers can't play radio. BoseHub takes over that job
+buttons on SoundTouch speakers can't play radio. BosetHub takes over that job
 from your own home network, so the buttons work again, and gives you an
 iPhone, iPad and web app to set the six presets, control playback and group
 speakers.
 
 ## What you need
 
-1. **The BoseHub app** for iPhone and iPad, from the App Store. (A web version
-   is also included with the server.)
-2. **The BoseHub server**, a free, small program that runs on a device in your
+1. **The BosetHub app** for iPhone and iPad, from the
+   [App Store](https://apps.apple.com/us/app/bosethub/id6842801973). On your Home
+   Screen, the app and the server's web page still show the name BoseHub.
+   (A web version is also included with the server.)
+2. **The BosetHub server**, a free, small program that runs on a device in your
    home that is always on: a NAS (Synology, QNAP, WD My Cloud, Unraid,
    TrueNAS…), a Raspberry Pi, or a Windows PC or Mac that stays on.
 3. SoundTouch speakers on the same home network.
@@ -44,8 +46,8 @@ and whole-group volume.
 
 ## Manuals
 
-- [Installing the BoseHub server](docs/server-setup.md)
-- [BoseHub User Guide](docs/user-guide.md)
+- [Installing the BosetHub server](docs/server-setup.md)
+- [BosetHub User Guide](docs/user-guide.md)
 
 ## Help
 
@@ -58,13 +60,13 @@ happened.
 
 ## Privacy
 
-The BoseHub server runs on your own network and stores your presets and
+The BosetHub server runs on your own network and stores your presets and
 music-service sign-ins only on that device. It contacts radio services
 (such as TuneIn and the radio-browser.info directory) only to find and play
 stations. Nothing is sent to the developer.
 
 ---
 
-BoseHub is an independent product by Senine Studio. It is not made, endorsed
+BosetHub is an independent product by Senine Studio. It is not made, endorsed
 or supported by Bose Corporation. Bose and SoundTouch are trademarks of Bose
 Corporation.

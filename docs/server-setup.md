@@ -1,7 +1,7 @@
-# Installing the BoseHub server
+# Installing the BosetHub server
 
-The BoseHub app (iPhone, iPad and web) is a remote control. The part that
-makes the speakers' preset buttons work is the **BoseHub server**: a small
+The BosetHub app (iPhone, iPad and web) is a remote control. The part that
+makes the speakers' preset buttons work is the **BosetHub server**: a small
 program (about 8 MB, nothing else to install) that runs on a device in your
 home. When you press a preset button, the speaker asks the server what to play,
 so **the server has to be running all the time**.
@@ -121,7 +121,7 @@ Works with Raspberry Pi OS (Lite is enough) on a Pi 3, 4, 5 or Zero 2 W.
    ```sh
    sudo tee /etc/systemd/system/bosehub.service >/dev/null <<'EOF'
    [Unit]
-   Description=BoseHub server for SoundTouch speakers
+   Description=BosetHub server for SoundTouch speakers
    Wants=network-online.target
    After=network-online.target
 
@@ -206,7 +206,7 @@ Install **Container Station** from the App Center, then follow
    compose file from [Docker (any NAS)](#docker-any-nas) with the folder
    changed to `/mnt/user/appdata/bosehub`. **Compose Up.**
 
-Tautulli also uses port 8181. If you run it, set BoseHub to another port (see
+Tautulli also uses port 8181. If you run it, set BosetHub to another port (see
 [Settings](#settings)).
 
 ---
@@ -231,10 +231,10 @@ below.
 
 ### Docker (any NAS)
 
-This uses the small public `alpine` image to run the BoseHub program, so
+This uses the small public `alpine` image to run the BosetHub program, so
 there is nothing else to download.
 
-1. Make a folder on the NAS for BoseHub. Copy the right file for your NAS's
+1. Make a folder on the NAS for BosetHub. Copy the right file for your NAS's
    CPU into it and rename it to `bosehub`.
 2. Create a project/stack/application with this compose file. Change the
    **two marked lines**:
@@ -256,7 +256,7 @@ there is nothing else to download.
    ```
 3. Start it. The logs should show `BoseHub 1.0.0 listening on :8181`.
 
-**Host networking is required.** With the usual "bridge" networking, BoseHub
+**Host networking is required.** With the usual "bridge" networking, BosetHub
 cannot find the speakers, and it would tell the speakers the container's
 internal address, which they can't reach.
 
@@ -266,9 +266,9 @@ internal address, which they can't reach.
 
 For the **My Cloud EX2 Ultra, EX4100, PR2100/PR4100 and DL2100/DL4100**
 running My Cloud OS 5. (The single-drive **My Cloud Home** and **My Cloud Home
-Duo** can't run add-on programs, so they can't host BoseHub.)
+Duo** can't run add-on programs, so they can't host BosetHub.)
 
-1. **Install Entware**, so BoseHub starts by itself whenever the NAS restarts.
+1. **Install Entware**, so BosetHub starts by itself whenever the NAS restarts.
    WD only runs add-ons packaged as WD apps; the community **Entware** app
    fills the gap. Download the Entware `.bin` for your model from the WD
    Community app repository (for the EX2 Ultra:
@@ -291,7 +291,7 @@ Duo** can't run add-on programs, so they can't host BoseHub.)
    sh install.sh
    ```
 
-   Enter the SSH password when asked. The installer puts BoseHub in
+   Enter the SSH password when asked. The installer puts BosetHub in
    `/shares/Volume_1/BoseHub`, starts it, sets up auto-start through Entware,
    and shows the address to open.
 
@@ -399,7 +399,7 @@ on Ubuntu or
 on Fedora.
 
 For small devices without systemd, put `install.sh` and the Linux programs in
-one folder on the device and run `sh install.sh` there. It installs BoseHub
+one folder on the device and run `sh install.sh` there. It installs BosetHub
 with a start/stop script.
 
 ---
@@ -413,7 +413,7 @@ with a start/stop script.
    (`192.168.1.50`) when asked. Or use the web app at
    `http://192.168.1.50:8181`.
 3. Open **Settings** (⚙ at the bottom of the Speaker screen) and tap
-   **Connect** next to each speaker. BoseHub saves the speaker's presets,
+   **Connect** next to each speaker. BosetHub saves the speaker's presets,
    points the speaker at your server and restarts it (about a minute). Try one
    speaker first.
 4. Still in Settings, **sign in** to Pandora and iHeartRadio on each speaker,
