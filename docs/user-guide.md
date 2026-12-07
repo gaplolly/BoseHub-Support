@@ -82,7 +82,7 @@ comes from with **Source**:
 
 | Source | What it is |
 |--------|-----------|
-| **Stations** | Your own station library (see [Settings](#settings)). Starts with the Saints Channel stations. |
+| **Stations** | Your own station library (see [Settings](#settings)). Starts with a few example stations. |
 | **TuneIn** | Search by station name, call letters or city. |
 | **iHeart** | Search for a live iHeartRadio station, for example "KSL". Needs an iHeartRadio sign-in. |
 | **Pandora** | Your Pandora stations, or search for an artist to make a new one. Needs a Pandora sign-in. |
@@ -157,7 +157,6 @@ Tap **Done** to close Settings.
 |---------|--------|-------|
 | TuneIn radio | ✅ | No account needed |
 | Internet radio streams | ✅ | Add them to the station library, or use **Web radio** |
-| Saints Channel | ✅ | Already in the station library |
 | Bluetooth and AUX | ✅ | Use the speaker as usual |
 | Pandora | ⚠️ | Sign in once per speaker (below) |
 | iHeartRadio | ⚠️ | Sign in once per speaker (below) |

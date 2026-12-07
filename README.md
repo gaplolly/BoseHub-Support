@@ -36,9 +36,9 @@ time you press a preset button, so it has to be running all the time.
 | | |
 |---|---|
 | ✅ TuneIn radio | ✅ Internet radio streams |
-| ✅ Saints Channel | ✅ Bluetooth and AUX |
+| ✅ Bluetooth and AUX | Apple Music and Spotify via Bluetooth |
 | ⚠️ Pandora (sign in once per speaker) | ⚠️ iHeartRadio (sign in once per speaker) |
-| ❌ Amazon Music (blocked by Amazon) | Apple Music and Spotify via Bluetooth |
+| ❌ Amazon Music (blocked by Amazon) | |
 
 Multi-room: play the same music on several speakers in sync, with per-speaker
 and whole-group volume.
